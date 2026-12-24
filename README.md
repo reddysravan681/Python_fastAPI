@@ -1,6 +1,6 @@
-# Python API - FastAPI & MySQL
+# FastAPI CRUD — Raw SQL
 
-A RESTful API built with **FastAPI** and **PyMySQL**, using raw SQL queries (no SQLAlchemy — yet).
+A RESTful API built with **FastAPI** and **PyMySQL**, using raw SQL queries. This is the foundational learning version; the [SQLAlchemy and JWT-based continuation](https://github.com/reddysravan681/Python_fastAPI_latest) is maintained separately.
 
 ## Branches
 
@@ -19,7 +19,7 @@ A RESTful API built with **FastAPI** and **PyMySQL**, using raw SQL queries (no 
 ## Project Structure
 
 ```
-Python_API_FCC/
+Python_fastAPI/
 ├── app/
 │   ├── main.py        # FastAPI app + all endpoints
 │   ├── schemas.py     # Pydantic models (Post)
@@ -39,8 +39,8 @@ Python_API_FCC/
 ### 2. Clone & setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd Python_API_FCC
+git clone https://github.com/reddysravan681/Python_fastAPI.git
+cd Python_fastAPI
 python -m venv .venv
 .\.venv\Scripts\pip install -r requirements.txt
 ```
